@@ -1,0 +1,21 @@
+{
+  "name": "daily-task-tracker",
+  "version": "1.0.0",
+  "description": "A simple desktop daily task tracker",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^38.1.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.daily.tasktracker",
+    "productName": "Daily Task Tracker",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
